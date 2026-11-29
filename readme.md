@@ -16,6 +16,9 @@ Awesome list of React headless components! PRs are welcome.
 - [Headless Stepper](https://github.com/raisiqueira/headless-stepper-monorepo) - Production ready React hook to create awesome stepper components. Effortless to use, easy to customize.
 - [Headless UI](https://github.com/tailwindlabs/headlessui) – Completely unstyled, fully accessible UI components, designed to integrate with Tailwind CSS
 - [lightweight-charts-react-components](https://github.com/ukorvl/awesome-react-headless-components.git) - A set of headless React components for building financial charts with lightweight-charts library by TradingView
+- [moda-chart](https://github.com/park-taejoon/moda-chart-releases) - Headless chart library with a shared core and adapters for React, Vue 3, Vue 2, Svelte and vanilla JS.
+- [moda-editor](https://github.com/park-taejoon/moda-editor-releases) - Headless rich-text editor with a JSON-AST core and adapters for React, Vue 3, Vue 2, Svelte and vanilla JS.
+- [moda-grid](https://github.com/park-taejoon/moda-grid-releases) - Headless data grid with a shared core and adapters for React, Vue 3, Vue 2, Svelte and vanilla JS.
 - [Rad UI](https://github.com/rad-ui/ui) - An open-source, headless, accessibile UI component library for building modern, fast and performant React applications
 - [Radix UI](https://github.com/radix-ui/primitives) – A low-level UI component library with a focus on accessibility, customization and developer experience
 - [Reach UI](https://reach.tech/) - Accessible components for your React-based design system
